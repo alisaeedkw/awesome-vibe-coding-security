@@ -70,6 +70,7 @@ Security notes and common footguns per builder:
 - [Email security checker](https://www.bleek.dev/tools/email-security) - Verifies SPF, DKIM, and DMARC records.
 - [Have I Been Pwned](https://haveibeenpwned.com/) - Checks whether an email has appeared in a known breach.
 - [Pwned Passwords](https://haveibeenpwned.com/Passwords) - Checks a password against billions of breached credentials.
+- [VibeRaven migration check](https://viberaven.dev/test-supabase-rls-policies) - Run `npx -y viberaven check` to find Supabase tables without RLS in committed migrations before running policy tests.
 
 ## Standards and learning
 
