@@ -79,6 +79,7 @@ Security notes and common footguns per builder:
 - [OWASP Web Security Testing Guide](https://owasp.org/www-project-web-security-testing-guide/) - How professionals test an app end to end.
 - [MDN Web Security](https://developer.mozilla.org/en-US/docs/Web/Security) - Headers, CORS, and the browser security model.
 - [MITRE CWE](https://cwe.mitre.org/) - The catalog of software weakness types findings map to.
+- [Vibe coding security checklist (Gadriel)](https://gadriel.ai/code-security/vibe-coding-security-checklist) - Fifteen checks for secrets, dependencies, auth, inputs, AI features and deployment before you ship an AI-built app.
 
 ## Related resources
 
