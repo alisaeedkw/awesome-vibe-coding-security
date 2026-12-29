@@ -70,6 +70,7 @@ Security notes and common footguns per builder:
 - [Email security checker](https://www.bleek.dev/tools/email-security) - Verifies SPF, DKIM, and DMARC records.
 - [Have I Been Pwned](https://haveibeenpwned.com/) - Checks whether an email has appeared in a known breach.
 - [Pwned Passwords](https://haveibeenpwned.com/Passwords) - Checks a password against billions of breached credentials.
+- [ShieldSafe](https://github.com/young3325/ShieldSafe) - Checks local web app settings and flags missing security reports before deployment.
 
 ## Standards and learning
 
